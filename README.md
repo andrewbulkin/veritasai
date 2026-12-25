@@ -110,4 +110,4 @@ Run all cells from top to bottom. On the first run the notebook downloads the ta
 
 [scikit-learn](https://scikit-learn.org), [pandas](https://pandas.pydata.org), [Plotly](https://plotly.com/python).
 
-*This project is a prototype and does not constitute medical advice.*
+*This project is a prototype and does not constitute medical advice*
