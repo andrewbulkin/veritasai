@@ -92,7 +92,7 @@ We tested 13 well-known crises from 2008–2023, refitting the model each time o
 - **Accuracy depends on the source estimates**, which are modelled by the UN and revised retrospectively. With a 2% error in last year's value the advantage over baseline 2 almost disappears (1.60 against 1.66); at 5% it is gone.
 - **Dropping incomplete rows would hide the countries that matter most.** Only 180 of 200 countries would keep a forecast, and Somalia and South Sudan would vanish from the top 10.
 
-## Next steps
+## Ideas
 
 - Add operational data on conflicts and disasters (ACLED, UCDP, EM-DAT) to tell a protracted war from a one-off disaster.
 - Move to a 3–5-year forecast, where the baseline is weaker and slow indicators should be more useful.
