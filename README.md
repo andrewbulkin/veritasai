@@ -4,7 +4,7 @@ A machine learning model that forecasts under-five mortality one year ahead for 
 
 🏆 **Excellence Award, Veritas AI Hackathon 2026** (AI + Health track)
 
-**Team:** Andrew Bulkin, Kirill Mityanin · **Notebook:** [`Veritas-AI.ipynb`](Veritas-AI.ipynb)
+**Team:** [Andrew Bulkin](https://github.com/andrewbulkin), [Kirill Mityanin](https://github.com/kirughalaz) · **Notebook:** [`Veritas-AI.ipynb`](Veritas-AI.ipynb)
 
 ![Forecast of under-five mortality for 2025](images/map.png)
 
